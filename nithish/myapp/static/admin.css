@@ -1,0 +1,52 @@
+/* admin.css */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Times New Roman", serif;
+  background: url("images/food.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+}
+
+.page { min-height: 100vh; padding: 20px 25px 60px; position: relative; }
+
+nav {
+  width: 595px;
+  margin-left: auto;
+  background: #fff8e1;
+  border: 2px solid black;
+  padding: 14px 0;
+  display: flex;
+  justify-content: space-around;
+}
+nav a { color: #8b2500; font-size: 18px; text-decoration: underline; }
+
+h1.title {
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 100px;
+  font-weight: bold;
+  color: #ffe082;
+  margin: 10px 0 20px 25px;
+  text-transform: uppercase;
+}
+
+footer {
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 100%;
+  background: #808080;
+  color: black;
+  text-align: center;
+  padding: 2px 0;
+  font-size: 17px;
+}
+
+/* Admin page */
+
+.cards { display: flex; gap: 12px; justify-content: center; margin-top: 30px; }
+.card { background: #fff3d6; color: black; border-radius: 12px; padding: 20px 20px 18px; text-align: center; flex: 1; }
+.card h3 { margin: 15px 0 12px; font-size: 24px; }
+.card p  { margin: 0; font-size: 17px; }
+
+.admin-card img { width: 100%; height: 260px; object-fit: cover; border-radius: 50%; }
