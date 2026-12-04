@@ -202,18 +202,8 @@ footer {
   font-size: 17px;
 }
 
-/* Menu page */
 
-.cards { display: flex; gap: 12px; justify-content: center; margin-top: 30px; }
-.card { background: #fff3d6; color: black; border-radius: 12px; padding: 20px 20px 18px; text-align: center; flex: 1; }
-.card h3 { margin: 15px 0 12px; font-size: 24px; }
-.card p  { margin: 0; font-size: 17px; }
 
-.menu-card img { width: 100%; height: 188px; object-fit: cover; border-radius: 8px; }
-
-/* Veg / Non-veg section headings */
-.section-title { font-family: Verdana, sans-serif; font-size: 30px; color: #ffe082; margin: 35px 0 0 35px; }
-.menu-card h3 { font-size: 20px; }
 
 admin.html
 
@@ -294,14 +284,7 @@ footer {
   font-size: 17px;
 }
 
-/* Admin page */
 
-.cards { display: flex; gap: 12px; justify-content: center; margin-top: 30px; }
-.card { background: #fff3d6; color: black; border-radius: 12px; padding: 20px 20px 18px; text-align: center; flex: 1; }
-.card h3 { margin: 15px 0 12px; font-size: 24px; }
-.card p  { margin: 0; font-size: 17px; }
-
-.admin-card img { width: 100%; height: 260px; object-fit: cover; border-radius: 50%; }
 
 contact.html
 
@@ -383,14 +366,6 @@ footer {
   padding: 2px 0;
   font-size: 17px;
 }
-
-
-/* Contact page */
-.contact-box { margin: 60px 0 0 70px; }
-.contact-box h2 { font-size: 32px; margin: 40px 0 15px; }
-.contact-box p  { font-size: 17px; line-height: 1.15; margin: 0; }
-
-
 
 
 ```
