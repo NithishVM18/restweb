@@ -115,12 +115,7 @@ footer {
 }
 
 
-/* Home page */
-.tagline { font-family: Verdana, sans-serif; font-size: 45px; margin: -25px 0 20px 30px; font-weight: normal; }
-.quote   { text-align: center; font-family: Verdana, sans-serif; font-style: italic; font-size: 22px; }
-.about   { text-align: center; font-family: Verdana, sans-serif; font-size: 22px; padding: 0 20px; }
-.gallery { display: flex; justify-content: space-around; margin-top: 25px; }
-.gallery img { width: 45%; height: 310px; object-fit: cover; }
+
 
 menu.html
 
