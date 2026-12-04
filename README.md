@@ -77,9 +77,6 @@ body {
 
 
 
-
-
-
 .page { min-height: 100vh; padding: 20px 25px 60px; position: relative; }
 
 nav {
@@ -113,6 +110,12 @@ footer {
   font-size: 17px;
   
 }
+/* Home page */
+.tagline { font-family: Verdana, sans-serif; font-size: 45px; margin: -25px 0 20px 30px; font-weight: normal; }
+.quote   { text-align: center; font-family: Verdana, sans-serif; font-style: italic; font-size: 22px; }
+.about   { text-align: center; font-family: Verdana, sans-serif; font-size: 22px; padding: 0 20px; }
+.gallery { display: flex; justify-content: space-around; margin-top: 25px; }
+.gallery img { width: 45%; height: 310px; object-fit: cover; }
 
 
 
@@ -201,6 +204,18 @@ footer {
   padding: 2px 0;
   font-size: 17px;
 }
+/* Menu page */
+
+.cards { display: flex; gap: 12px; justify-content: center; margin-top: 30px; }
+.card { background: #fff3d6; color: black; border-radius: 12px; padding: 20px 20px 18px; text-align: center; flex: 1; }
+.card h3 { margin: 15px 0 12px; font-size: 24px; }
+.card p  { margin: 0; font-size: 17px; }
+
+.menu-card img { width: 100%; height: 188px; object-fit: cover; border-radius: 8px; }
+
+/* Veg / Non-veg section headings */
+.section-title { font-family: Verdana, sans-serif; font-size: 30px; color: #ffe082; margin: 35px 0 0 35px; }
+.menu-card h3 { font-size: 20px; }
 
 
 
@@ -283,6 +298,14 @@ footer {
   padding: 2px 0;
   font-size: 17px;
 }
+/* Admin page */
+
+.cards { display: flex; gap: 12px; justify-content: center; margin-top: 30px; }
+.card { background: #fff3d6; color: black; border-radius: 12px; padding: 20px 20px 18px; text-align: center; flex: 1; }
+.card h3 { margin: 15px 0 12px; font-size: 24px; }
+.card p  { margin: 0; font-size: 17px; }
+
+.admin-card img { width: 100%; height: 260px; object-fit: cover; border-radius: 50%; }
 
 
 
@@ -366,6 +389,10 @@ footer {
   padding: 2px 0;
   font-size: 17px;
 }
+/* Contact page */
+.contact-box { margin: 60px 0 0 70px; }
+.contact-box h2 { font-size: 32px; margin: 40px 0 15px; }
+.contact-box p  { font-size: 17px; line-height: 1.15; margin: 0; }
 
 
 ```
